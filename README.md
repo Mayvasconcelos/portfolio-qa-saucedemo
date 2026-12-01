@@ -4,7 +4,7 @@ Este projeto reúne meus estudos práticos de testes de software realizados no s
 
 Aqui eu pratico o dia a dia de QA: leitura das telas, criação de cenários de teste, execução manual, organização das tarefas no Jira e registro dos erros encontrados.
 
-## O que eu eu usei neste projeto
+## O que eu usei neste projeto
 * Jira (organização das tarefas nas colunas To Do, In Progress, In Review e Done)
 * Testes manuais exploratórios e funcionais
 * Documentação de Casos de Teste e Reporte de Bugs
